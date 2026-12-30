@@ -1,5 +1,10 @@
 # Modeling and Nonlinear Control of a Continuous Photobioreactor
 
+**BIOPROCESSES · NONLINEAR CONTROL**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 ## Project objective
 
 This project models a continuous microalgae photobioreactor and compares ways of controlling its biomass output. The central engineering problem is that biomass growth, substrate consumption, and intracellular storage are coupled and nonlinear. Changes in feed or environmental conditions affect several states, while some intracellular quantities are difficult to measure online.
