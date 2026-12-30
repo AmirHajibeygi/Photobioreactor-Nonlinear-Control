@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="SIM/S1/Result/1.jpg" alt="Illustrative simulation figure from the photobioreactor study." width="680">
+
+<sub>Illustrative simulation figure from the photobioreactor study.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can biomass production be controlled in a coupled nonlinear photobioreactor? |
+| **Method** | Model the process in MATLAB/Simulink and investigate PI, nonlinear control, feedforward and state estimation. |
+| **Result and scope** | The project reports scenario-dependent simulated responses; comparisons depend on the chosen model, tuning and disturbances. |
+
+**Contents:** [Project objective](#project-objective) · [Process and variables](#process-and-variables) · [Open-loop behavior and sensitivity](#open-loop-behavior-and-sensitivity) · [Controllers investigated](#controllers-investigated) · [Observer-based control](#observer-based-control) · [What the simulations show](#what-the-simulations-show) · [Repository map](#repository-map) · [Running and interpreting the files](#running-and-interpreting-the-files)
+
+**Related projects:** [bioethanol bioreactor control](https://github.com/AmirHajibeygi/Bioethanol-Bioreactor-Modern-Control)
+
+---
+
 ## Project objective
 
 This project models a continuous microalgae photobioreactor and compares ways of controlling its biomass output. The central engineering problem is that biomass growth, substrate consumption, and intracellular storage are coupled and nonlinear. Changes in feed or environmental conditions affect several states, while some intracellular quantities are difficult to measure online.
